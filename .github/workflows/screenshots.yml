@@ -2,7 +2,7 @@ name: Simulator Screenshots
 
 on:
   push:
-    branches: [main]
+    branches: [main, hinge-action-test]
     paths:
       - 'Breathe/**'
       - 'BreatheWidget/**'
