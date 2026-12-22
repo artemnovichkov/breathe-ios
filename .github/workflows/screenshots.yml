@@ -2,7 +2,7 @@ name: Simulator Screenshots
 
 on:
   push:
-    branches: [main, hinge-action-test]
+    branches: [main, hinge-action-test-2]
     paths:
       - 'Breathe/**'
       - 'BreatheWidget/**'
@@ -69,7 +69,7 @@ jobs:
 
       - name: Install hinge
         if: matrix.device == 'duo'
-        uses: artemnovichkov/hinge@v0.4.0
+        uses: artemnovichkov/hinge@4703289fa158aaf178db01771fa9a05e841abb31
         with:
           boot: false
 
