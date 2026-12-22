@@ -104,9 +104,13 @@ iphone_set() {
 duo_pose() {
   local orientation=$1 angle=$2
   log "pose $orientation $angle"
+  uptime
+  local PS4='+ $(date +%H:%M:%S) '
+  set -x
   limit 300 "$HINGE" -d "$UDID" orient "$orientation"
   limit 300 "$HINGE" -d "$UDID" "$angle" --wait
   limit 300 "$HINGE" -d "$UDID" posture
+  set +x
 }
 
 duo_set() {
